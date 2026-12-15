@@ -1,164 +1,120 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,100:00d4aa&height=300&section=header&text=Yassine%20Dhaoui&fontSize=36&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
+# Yassine Dhaoui
 
-### 🌐 Network & Systems Engineering · Infrastructure & Sécurité
+**Étudiant en 3ᵉ Année — Ingénierie des Systèmes Informatiques**  
+*Spécialité : Réseaux & Sécurité des infrastructures*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yassine%20Dhaoui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yassine-dhaoui-b67a02321)
-[![Email](https://img.shields.io/badge/Email-YASSINE.DHAOUI%40OUTLOOK.COM-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:YASSINE.DHAOUI@OUTLOOK.COM)
-[![Location](https://img.shields.io/badge/Localisation-Gab%C3%A8s%2C%20Tunisie-1a1a2e?style=for-the-badge&logo=googlemaps&logoColor=white)]()
-[![Phone](https://img.shields.io/badge/T%C3%A9l%3A_%2B216_29_781_481-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)]()
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yassine%20Dhaoui-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yassine-dhaoui-b67a02321/)
+[![Email](https://img.shields.io/badge/Email-dhaoui.yassine%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:dhaoui.yassine@outlook.com)
+[![Location](https://img.shields.io/badge/Localisation-Gab%C3%A8s%2C%20Tunisie-1f2937?style=flat-square&logo=googlemaps&logoColor=white)]()
+[![Phone](https://img.shields.io/badge/T%C3%A9l-%2B216%2029%20781%20481-25D366?style=flat-square&logo=whatsapp&logoColor=white)]()
 
 </div>
 
 ---
 
-## 🧭 À propos de moi
+## À propos
 
-```yaml
-nom        : Yassine Dhaoui
-profil     : Étudiant en ingénierie des systèmes informatiques
-spécialité : Réseaux & Sécurité des infrastructures
-établissement : ISSAT Gafsa
-expérience : Hôpital FSI-Marsa — Juillet 2025
-domaines   : Réseau · Systèmes · Virtualisation · Sécurité
-status     : ✅ Ouvert aux stages & opportunités techniques
-```
-
-> 💡 *Concevoir, sécuriser et automatiser des infrastructures réseau et systèmes — de la couche d'accès jusqu'au périmètre, en laboratoire comme en environnement réel.*
-
----
-
-## 💼 Expérience & Projets Clés
-
-### 🏥 Expérience Professionnelle
-
-<table>
-<tr>
-<td width="60">🏥</td>
-<td>
-
-**Stagiaire — Réseaux Informatiques & Maintenance des Systèmes**  
-`Hôpital FSI-Marsa` · *Juillet 2025*
-
-- 🔧 Maintenance préventive et corrective : postes de travail, imprimantes, équipements réseau
-- 💿 Installation et configuration de logiciels (Kaspersky, ERP hospitalier)
-- 🌐 Adressage IP, segmentation **VLAN** et câblage structuré
-- 🖥️ Administration à distance (**VNC Viewer**) et diagnostic réseau (**IPScan**)
-
-</td>
-</tr>
-</table>
-
-### 🚀 Projet Clé — Architecture WAN Multi-Sites & Sécurité Périmétrique
-
-<table>
-<tr>
-<td width="60">🌐</td>
-<td>
-
-**Conception et simulation d'un réseau WAN multi-sites sécurisé**  
-`GNS3 · Cisco IOS · pfSense` · *Projet personnel / académique*
-
-- 🛰️ **WAN MPLS L3VPN** : déploiement multi-sites avec **VRF**, **LDP** et **MP-iBGP VPNv4** pour l'isolation et l'interconnexion des sites
-- 🔀 **Routage** : **OSPF** comme IGP de cœur, **BGP** pour la signalisation VPNv4 et la redistribution
-- 🧱 **Sécurité périmétrique** : **pfSense** en pare-feu de bordure — filtrage, segmentation et VPN
-- 🧪 **Validation** : analyse de trafic et tests de connectivité inter-sites sous **GNS3**
-
-</td>
-</tr>
-</table>
-
-### 🧪 Autres Projets & Labs
-
-| Projet | Description | Tech |
-|--------|-------------|------|
-| 🔵 [**vlan-lab-hospital**](https://github.com/yassine-dhaoui/vlan-lab-hospital) | Simulation d'infrastructure réseau hospitalière : VLAN, adressage IP, câblage — inspiré du stage FSI | ![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square&logo=cisco) |
-| 🟢 [**ospf-rip-routing-labs**](https://github.com/yassine-dhaoui/ospf-rip-routing-labs) | Topologies de routage dynamique OSPF & RIP sur équipements Cisco | ![GNS3](https://img.shields.io/badge/GNS3-22c55e?style=flat-square) ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco) |
-| 🟠 [**windows-server-ad-setup**](https://github.com/yassine-dhaoui/windows-server-ad-setup) | Mise en place d'Active Directory, DNS, DHCP et stratégies de groupe | ![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) |
-| 🟣 [**python-network-scanner**](https://github.com/yassine-dhaoui/python-network-scanner) | Script Python de scan réseau et de détection d'hôtes actifs | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-
----
-
-## 🛠️ Compétences Techniques
-
-### 🌐 Routage & Commutation / WAN
-![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![RIP](https://img.shields.io/badge/RIP-ef4444?style=flat-square)
-![OSPF](https://img.shields.io/badge/OSPF-ef4444?style=flat-square)
-![BGP](https://img.shields.io/badge/BGP-ef4444?style=flat-square)
-![MPLS L3VPN](https://img.shields.io/badge/MPLS_L3VPN-0ea5e9?style=flat-square)
-![VRF](https://img.shields.io/badge/VRF-0ea5e9?style=flat-square)
-![LDP](https://img.shields.io/badge/LDP-0ea5e9?style=flat-square)
-![VLANs](https://img.shields.io/badge/VLANs-f97316?style=flat-square)
-
-### 🧱 Sécurité Périmétrique & Pare-feu
-![pfSense](https://img.shields.io/badge/pfSense-0052CC?style=flat-square)
-![Filtrage & ACL](https://img.shields.io/badge/Filtrage_%26_ACL-1a1a2e?style=flat-square)
-![Segmentation](https://img.shields.io/badge/Segmentation-1a1a2e?style=flat-square)
-![VPN IPsec](https://img.shields.io/badge/VPN_IPsec-00d4aa?style=flat-square)
-
-### 🖥️ Systèmes & Administration
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D6?style=flat-square&logo=microsoft&logoColor=white)
-![DNS](https://img.shields.io/badge/DNS-8b5cf6?style=flat-square)
-![DHCP](https://img.shields.io/badge/DHCP-8b5cf6?style=flat-square)
-![Ubuntu](https://img.shields.io/badge/Ubuntu_E24A0B?style=flat-square&logo=ubuntu&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-
-### ⚙️ Virtualisation, Conteneurs & Cloud / IaC
-![VMware Workstation](https://img.shields.io/badge/VMware_Workstation-607078?style=flat-square&logo=vmware&logoColor=white)
-![VMware ESXi](https://img.shields.io/badge/VMware_ESXi-607078?style=flat-square&logo=vmware&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![LocalStack](https://img.shields.io/badge/LocalStack-22c55e?style=flat-square)
-
-### 🧰 Simulation, Réseau & Scripting
-![GNS3](https://img.shields.io/badge/GNS3-22c55e?style=flat-square)
-![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0052CC?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+Étudiant en 3ᵉ année d'ingénierie des réseaux et systèmes, passionné par l'administration réseau et la sécurité des infrastructures. Deux expériences pratiques (hôpital, Next Step) : configuration d'équipements Cisco (OSPF, MPLS L3VPN, MP-BGP), sécurisation périmétrique avec pfSense (NAT, filtrage, DMZ), administration Windows/Linux et maintenance. Rigoureux et réactif.
 
 ---
 
 ## 🎓 Formation
 
-<table>
-<tr>
-<td>🎓</td>
-<td><strong>Licence — Ingénierie des Systèmes Informatiques (Réseaux & Sécurité)</strong><br>ISSAT Gafsa</td>
-<td align="right"><code>2025 – 2027</code></td>
-</tr>
-<tr>
-<td>📜</td>
-<td><strong>Baccalauréat Informatique</strong><br>Lycée Abouloubaba, Gabès</td>
-<td align="right"><code>2023 – 2024</code></td>
-</tr>
-</table>
+| Période | Diplôme | Établissement |
+| :--- | :--- | :--- |
+| 2024 – 2027 | Licence en Ingénierie Réseaux Informatique et Système | Institut Supérieur des Sciences Appliquées et de Technologie (ISSAT), Gafsa |
+| 2023 – 2024 | Baccalauréat — section informatique | Lycée secondaire Abou Loubaba, Gabès |
 
 ---
 
-## 🌍 Langues
+## 💼 Expérience professionnelle
 
-<div align="center">
+### Stagiaire Réseaux & Sécurité Informatique — Next Step · Août 2026
 
-| 🇹🇳 Arabe | 🇫🇷 Français | 🇬🇧 Anglais |
-|:---------:|:------------:|:-----------:|
-| ![Courant](https://img.shields.io/badge/Courant-00d4aa?style=flat-square) | ![Intermédiaire](https://img.shields.io/badge/Interm%C3%A9diaire-4f9eff?style=flat-square) | ![Intermédiaire](https://img.shields.io/badge/Interm%C3%A9diaire-4f9eff?style=flat-square) |
+- Conception d'une **architecture WAN multi-sites sécurisée MPLS L3VPN** (simulation GNS3) reliant 1 Datacenter et 3 agences (Tunis, Mahdia, Djerba).
+- Configuration d'un backbone **MPLS L3VPN** (3 routeurs PE Cisco IOS) : OSPF underlay, LDP, VRF, RD/RT, MP-IBGP VPNv4.
+- Routage **OSPF PE-CE** et plan d'adressage pour les 4 sites.
+- Sécurisation de chaque site avec **pfSense** : segmentation LAN/DMZ, règles de filtrage, NAT.
+- Validation par tests de connectivité de bout en bout et d'isolation des LAN.
+- Dépannage : blocage des réseaux privés sur l'interface WAN pfSense.
 
-</div>
+### Stagiaire Réseaux informatiques et maintenance des systèmes — Hôpital FSI - Marsa · Juillet 2025
+
+- Maintenance préventive et corrective des ordinateurs, imprimantes et équipements réseau.
+- Installation, configuration et mise à jour des logiciels essentiels (Kaspersky, systèmes ERP).
+- Configuration réseau : adressage IP, VLAN et câblage structuré.
+- Administration à distance et diagnostic réseau avec **VNC Viewer** et **IPScan**.
+- Dépannage, sécurité informatique et travail en équipe en environnement professionnel.
 
 ---
 
-<div align="center">
+## 🛠️ Compétences
 
-### 📫 Disponible pour un stage ou une opportunité en Réseaux, Systèmes & Sécurité !
+### Réseaux & protocoles
+![IPv4/IPv6](https://img.shields.io/badge/IPv4%2FIPv6-0A66C2?style=flat-square)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0A66C2?style=flat-square)
+![Ethernet](https://img.shields.io/badge/Ethernet-0A66C2?style=flat-square)
+![Wi-Fi](https://img.shields.io/badge/Wi--Fi-0A66C2?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-0A66C2?style=flat-square)
+![DHCP](https://img.shields.io/badge/DHCP-0A66C2?style=flat-square)
+![LAN/WAN](https://img.shields.io/badge/LAN%2FWAN-0A66C2?style=flat-square)
+![RIP](https://img.shields.io/badge/RIP-0A66C2?style=flat-square)
+![OSPF](https://img.shields.io/badge/OSPF-0A66C2?style=flat-square)
+![MP-BGP](https://img.shields.io/badge/MP--BGP-0A66C2?style=flat-square)
+![MPLS L3VPN](https://img.shields.io/badge/MPLS_L3VPN-0A66C2?style=flat-square)
+![VLAN](https://img.shields.io/badge/VLAN-0A66C2?style=flat-square)
+![STP](https://img.shields.io/badge/STP-0A66C2?style=flat-square)
+![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/Contactez--moi_sur-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/yassine-dhaoui-b67a02321)
-[![Email](https://img.shields.io/badge/Envoyez--moi_un-Email-0078D4?style=for-the-badge&logo=microsoftoutlook)](mailto:YASSINE.DHAOUI@OUTLOOK.COM)
+### Administration système & sécurité
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D6?style=flat-square&logo=microsoft&logoColor=white)
+![Group Policy](https://img.shields.io/badge/Group_Policy-0078D6?style=flat-square&logo=windows&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-0052CC?style=flat-square)
+![FortiGate](https://img.shields.io/badge/FortiGate-EE3124?style=flat-square)
+![Windows Troubleshooting](https://img.shields.io/badge/Windows_Troubleshooting-1f2937?style=flat-square&logo=windows&logoColor=white)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4aa,100:0b1120&height=80&section=footer" width="100%"/>
+### Systèmes d'exploitation
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E24A0B?style=flat-square&logo=ubuntu&logoColor=white)
 
-</div>
+### Outils & virtualisation
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-607078?style=flat-square&logo=vmware&logoColor=white)
+![GNS3](https://img.shields.io/badge/GNS3-22c55e?style=flat-square)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+
+### Programmation
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+### Bases de données
+![SQL](https://img.shields.io/badge/SQL-0d9488?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+---
+
+## 🌐 Langues
+
+| Langue | Niveau |
+| :--- | :--- |
+| Arabe | Courant |
+| Français | Intermédiaire |
+| Anglais | Intermédiaire |
+
+---
+
+## 📫 Contact
+
+| | |
+| :--- | :--- |
+| **Email** | dhaoui.yassine@outlook.com |
+| **Téléphone** | +216 29 781 481 |
+| **Localisation** | rue-zhour-09-bouchamma, Gabès, Tunisie |
+| **LinkedIn** | [linkedin.com/in/yassine-dhaoui-b67a02321](https://linkedin.com/in/yassine-dhaoui-b67a02321/) |
